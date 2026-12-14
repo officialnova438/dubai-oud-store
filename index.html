@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DUBAI OUD | Luxury Arabian Perfumes</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #100e0b;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #100e0b;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #4b3a21;
+}
+
+.logo {
+    color: #d8b36b;
+    font-size: 25px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+}
+
+.cart {
+    color: #d8b36b;
+    font-weight: bold;
+}
+
+.hero {
+    min-height: 480px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    background:
+      linear-gradient(90deg, #100e0bee, #100e0b55),
+      url("https://images.unsplash.com/photo-1594035910387-fea47794261f?w=1600");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero small {
+    color: #d8b36b;
+    letter-spacing: 4px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 68px);
+    margin: 22px 0;
+    line-height: 1.1;
+}
+
+.hero p {
+    color: #ddd0ba;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 26px;
+    background: #c8a15d;
+    color: #100e0b;
+    border: none;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.collection {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.collection h2 {
+    color: #d8b36b;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #aaa;
+    margin-bottom: 40px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product {
+    background: #211c15;
+    padding: 15px;
+    border: 1px solid #403322;
+}
+
+.product img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.product h3 {
+    margin: 18px 0 10px;
+}
+
+.price {
+    color: #d8b36b;
+    margin-bottom: 18px;
+}
+
+.product button {
+    width: 100%;
+}
+
+.cart-message {
+    color: #d8b36b;
+    margin-top: 25px;
+    min-height: 24px;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    border-top: 1px solid #403322;
+    color: #aaa;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 420px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">DUBAI OUD</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#collection">Collection</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="cart">
+        BAG: <span id="cart-count">0</span>
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+
+        <small>THE ART OF ARABIAN PERFUMERY</small>
+
+        <h1>Discover The Luxury Of Oud.</h1>
+
+        <p>
+            Explore a collection of elegant Arabian
+            fragrances inspired by the spirit of Dubai.
+        </p>
+
+        <a href="#collection" class="btn">
+            SHOP COLLECTION
+        </a>
+
+    </div>
+</section>
+
+<section class="collection" id="collection">
+
+    <h2>Our Signature Collection</h2>
+
+    <p class="subtitle">
+        Discover fragrances made to leave an impression.
+    </p>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600" alt="Oud perfume">
+
+            <h3>Royal Oud</h3>
+            <p class="price">AED 350</p>
+
+            <button class="btn"
+                onclick="addToCart('Royal Oud')">
+                ADD TO BAG
+            </button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=600" alt="Luxury fragrance">
+
+            <h3>Golden Musk</h3>
+            <p class="price">AED 280</p>
+
+            <button class="btn"
+                onclick="addToCart('Golden Musk')">
+                ADD TO BAG
+            </button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=600" alt="Arabian perfume">
+
+            <h3>Arabian Night</h3>
+            <p class="price">AED 420</p>
+
+            <button class="btn"
+                onclick="addToCart('Arabian Night')">
+                ADD TO BAG
+            </button>
+        </div>
+
+    </div>
+
+    <p class="cart-message" id="cart-message"></p>
+
+</section>
+
+<section class="collection" id="contact">
+    <h2>Experience Arabian Luxury</h2>
+    <p class="subtitle">
+        Discover your signature fragrance today.
+    </p>
+    <a href="mailto:YOUR-EMAIL-HERE" class="btn">
+        CONTACT US
+    </a>
+</section>
+
+<footer>
+    © 2026 DUBAI OUD. Demo Ecommerce Store.
+</footer>
+
+<script>
+
+let cartCount = 0;
+
+function addToCart(productName) {
+
+    cartCount++;
+
+    document.getElementById("cart-count").textContent =
+        cartCount;
+
+    document.getElementById("cart-message").textContent =
+        productName + " added to your bag!";
+
+}
+
+</script>
+
+</body>
+</html>
